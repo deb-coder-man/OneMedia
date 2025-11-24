@@ -14,11 +14,14 @@ datasource db {
 }
 
 
+
+
+
 /***** Enums *****/
 enum Gender {
-  MALE,
-  FEMALE,
-  OTHER,
+  MALE
+  FEMALE
+  OTHER
   UNSPECIFIED
 }
 
@@ -33,5 +36,5 @@ model User {
   dob DateTime?
   blurb String?
   createdAt DateTime @default(now())
-  active Boolean @default(True)
+  active Boolean @default(true)
 }
